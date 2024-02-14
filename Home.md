@@ -2,7 +2,7 @@
 ![1-Photoroom png-Photoroom](https://github.com/sundaestroll/CS641S2024/assets/126955050/1e9e5196-28eb-448b-854a-74f94bb436b1)
 # CS691- Spring 2024 Deliverables
 ## Presentations (Sprint Review)
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/SMFUaaM_e04) | [Download Deliverable 1 Presentation MP4] (https://github.com/sundaestroll/CS641S2024/assets/126955050/1f1b1fe3-b938-405a-abd7-17a2afabd066)
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/SMFUaaM_e04) | [[Download Deliverable 1 for Presentation MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/1f1b1fe3-b938-405a-abd7-17a2afabd066)] 
 
 
 > 1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/sundaestroll/CS641S2024/files/14284767/Deliverable.1.pdf)
