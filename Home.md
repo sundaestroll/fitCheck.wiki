@@ -13,7 +13,7 @@
 [Sprint 1 Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
 
 ## Retrospectives
-1.[Watch Sprint 1 Retrospectives] () | [Download Sprint 1 Retrospectives MP4]()
+1.[Watch Sprint 1 Retrospectives] (https://youtu.be/Zb_7rwGBE2k) | [Download Sprint 1 Retrospectives MP4](https://github.com/sundaestroll/CS641S2024/assets/126955050/ed62b4cf-92a3-4110-96ec-7297c2ff04c6)
 
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/sundaestroll/CS641S2024/files/14284842/Team.Agreement.pdf)
