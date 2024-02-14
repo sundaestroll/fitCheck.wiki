@@ -10,7 +10,7 @@
 > 1b.[Download Deliverable 1 for Presentation Slides as ppt](https://github.com/sundaestroll/CS641S2024/files/14283962/Deliverable.1.1.pptx)
 
 ## Sprint Burndown Charts and Completed Tasks
-[Sprint 1 Completed Tasks] (https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
+[Sprint 1 Completed Tasks](https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
 
 ## Retrospectives
 1.[Watch Sprint 1 Retrospectives] () | [Download Sprint 1 Retrospectives MP4]()
