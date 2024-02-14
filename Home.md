@@ -9,9 +9,11 @@
 > 1b.[Download Deliverable 1 for Presentation Slides as ppt](https://github.com/sundaestroll/CS641S2024/files/14283962/Deliverable.1.1.pptx)
 
 ## Sprint Burndown Charts and Completed Tasks
-[Sprint 1 Completed Tasks](https://github.com/htmw/CS691-Wiki-Templates/blob/main)
+[Sprint 1 Completed Tasks] (https://github.com/sundaestroll/CS641S2024/files/14284930/sprint1burndownChartsNCompletedTasks.pdf)
+
 ## Retrospectives
-1.[ Sprint 1 Retrospective](https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospect%201.pdf)
+1.[ Watch Sprint 1 Retrospectives] () | [Download Sprint 1 Retrospectives MP4]()
+
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/sundaestroll/CS641S2024/files/14284842/Team.Agreement.pdf)
 | [Download Team Working Agreement as Word Document](https://github.com/sundaestroll/CS641S2024/files/14284834/Team.Agreement.docx)
