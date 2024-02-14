@@ -10,5 +10,9 @@
 
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Completed Tasks](https://github.com/htmw/CS691-Wiki-Templates/blob/main)
+## Retrospectives
+1.[ Sprint 1 Retrospective](https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospect%201.pdf)
 ## Team Working Agreement
-[Team Working Agreement as PDF](https://github.com/htmw/CS691-Wiki-Templates/blob/main) | [Download Team Working Agreement as Word Document](https://github.com/htmw/CS691-Wiki-Templates/blob/main)
+[Team Working Agreement as PDF](https://github.com/sundaestroll/CS641S2024/files/14284842/Team.Agreement.pdf)
+| [Download Team Working Agreement as Word Document](https://github.com/sundaestroll/CS641S2024/files/14284834/Team.Agreement.docx)
+
