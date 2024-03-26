@@ -2,8 +2,6 @@
 <style>
         .container {
             background-color: white;
-            display: inline-block; /* Ensures the container only takes the necessary width */
-            padding: 20px; /* Add padding for spacing */
         }
     </style>
 </head>
