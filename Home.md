@@ -11,6 +11,7 @@ This project is a web application that helps you create your own digital closet.
 <tr>
     <td align="center" valign="center">
 <img src="https://github.com/sundaestroll/fitCheck/blob/main/wiki/tech.png" >
+ </td>
 
 # Presentations
 ### Sprint 1
